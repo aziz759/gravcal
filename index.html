@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="GRAVCAL - Elite calisthenics equipment for serious athletes. Control gravity through discipline and strength."
+    />
+    <title>GRAVCAL | Gravity + Calisthenics</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Language Data Attributes for RTL Support -->
+    <div id="language-data" data-current-lang="en"></div>
+
+    <!-- SECTION 1: ENTERPRISE NAVBAR -->
+    <header class="navbar" id="main-navbar">
+      <div class="container">
+        <div class="navbar-container">
+          <!-- Logo -->
+          <div class="logo">
+            <a href="#hero" class="logo-link">GRAVCAL</a>
+            <span class="logo-tagline">Gravity + Calisthenics</span>
+          </div>
+
+          <!-- Mega Navigation -->
+          <nav class="main-nav">
+            <ul class="nav-list">
+              <li class="nav-item">
+                <a href="#hero" class="nav-link" data-i18n="nav.home">Home</a>
+              </li>
+              <li class="nav-item">
+                <a href="#products" class="nav-link" data-i18n="nav.equipment"
+                  >Equipment</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#athletes" class="nav-link" data-i18n="nav.athletes"
+                  >Athletes</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#education" class="nav-link" data-i18n="nav.education"
+                  >Education</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="#testimonials"
+                  class="nav-link"
+                  data-i18n="nav.testimonials"
+                  >Testimonials</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#community" class="nav-link" data-i18n="nav.community"
+                  >Community</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Language Switcher -->
+          <div class="language-switcher">
+            <button class="lang-btn active" data-lang="en" data-i18n="lang.en">
+              EN
+            </button>
+            <button class="lang-btn" data-lang="fr" data-i18n="lang.fr">
+              FR
+            </button>
+            <button class="lang-btn" data-lang="ar" data-i18n="lang.ar">
+              AR
+            </button>
+          </div>
+
+          <!-- Cart Icon with Counter -->
+          <div class="cart-container">
+            <button class="cart-btn" id="cart-toggle">
+              <svg class="cart-icon" viewBox="0 0 24 24">
+                <path
+                  d="M17,18C15.89,18 15,18.89 15,20A2,2 0 0,0 17,22A2,2 0 0,0 19,20C19,18.89 18.1,18 17,18M1,2V4H3L6.6,11.59L5.24,14.04C5.09,14.32 5,14.65 5,15A2,2 0 0,0 7,17H19V15H7.42C7.28,15 7.17,14.89 7.17,14.75L7.2,14.63L8.1,13H15.55C16.3,13 16.96,12.58 17.3,11.97L20.88,5.5C20.95,5.34 21,5.17 21,5A1,1 0 0,0 20,4H5.21L4.27,2M7,18C5.89,18 5,18.89 5,20A2,2 0 0,0 7,22A2,2 0 0,0 9,20C9,18.89 8.1,18 7,18Z"
+                />
+              </svg>
+              <span class="cart-counter" id="cart-counter">0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- SECTION 2: CINEMATIC HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-background"></div>
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title" data-i18n="hero.title">CONTROL GRAVITY</h1>
+          <h2 class="hero-subtitle" data-i18n="hero.subtitle">
+            Elite Calisthenics Equipment for Serious Athletes
+          </h2>
+          <p class="hero-description" data-i18n="hero.description">
+            Professional-grade street workout equipment engineered for maximum
+            performance, durability, and athletic progression.
+          </p>
+          <div class="hero-cta">
+            <a
+              href="#products"
+              class="btn btn-primary"
+              data-i18n="hero.cta.primary"
+              >EXPLORE EQUIPMENT</a
+            >
+            <a
+              href="#athletes"
+              class="btn btn-secondary"
+              data-i18n="hero.cta.secondary"
+              >MEET ATHLETES</a
+            >
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator">
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PRODUCT ECOSYSTEM -->
+    <section class="products-section" id="products">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="products.title">
+            PROFESSIONAL EQUIPMENT
+          </h2>
+          <p class="section-subtitle" data-i18n="products.subtitle">
+            Engineered for elite performance and durability
+          </p>
+        </div>
+
+        <!-- SECTION 4: ADVANCED FILTER ENGINE -->
+        <div class="filter-engine" id="filter-engine">
+          <div class="filter-header">
+            <h3 data-i18n="filters.title">FILTER EQUIPMENT</h3>
+            <button
+              class="filter-reset-btn"
+              id="reset-filters"
+              data-i18n="filters.reset"
+            >
+              Reset All
+            </button>
+          </div>
+
+          <div class="filter-grid">
+            <!-- Category Filter -->
+            <div class="filter-group">
+              <label class="filter-label" data-i18n="filters.category"
+                >Category</label
+              >
+              <div class="filter-options">
+                <button
+                  class="filter-option active"
+                  data-filter="category"
+                  data-value="all"
+                >
+                  All
+                </button>
+                <button
+                  class="filter-option"
+                  data-filter="category"
+                  data-value="pullup"
+                >
+                  Pull-Up Systems
+                </button>
+                <button
+                  class="filter-option"
+                  data-filter="category"
+                  data-value="parallettes"
+                >
+                  Parallettes
+                </button>
+                <button
+                  class="filter-option"
+                  data-filter="category"
+                  data-value="rings"
+                >
+                  Rings
+                </button>
+                <button
+                  class="filter-option"
+                  data-filter="category"
+                  data-value="bands"
+                >
+                  Resistance Bands
+                </button>
+                <button
+                  class="filter-option"
+                  data-filter="category"
+                  data-value="weighted"
+                >
+                  Weighted Equipment
+                </button>
+                <button
+                  class="filter-option"
+                  data-filter="category"
+                  data-value="accessories"
+                >
+                  Accessories
+                </button>
+              </div>
+            </div>
+
+            <!-- Price Range Filter -->
+            <div class="filter-group">
+              <label class="filter-label" data-i18n="filters.price"
+                >Price Range</label
+              >
+              <div class="price-range">
+                <input
+                  type="range"
+                  class="range-slider"
+                  id="price-range"
+                  min="0"
+                  max="500"
+                  value="500"
+                />
+                <div class="price-values">
+                  <span>0 DT</span>
+                  <span id="price-max">500 DT</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Skill Level Filter -->
+            <div class="filter-group">
+              <label class="filter-label" data-i18n="filters.skill"
+                >Skill Level</label
+              >
+              <div class="filter-options">
+                <button
+                  class="filter-option active"
+                  data-filter="skill"
+                  data-value="all"
+                >
+                  All Levels
+                </button>
+                <button
+                  class="filter-option"
+                  data-filter="skill"
+                  data-value="beginner"
+                >
+                  Beginner
+                </button>
+                <button
+                  class="filter-option"
+                  data-filter="skill"
+                  data-value="intermediate"
+                >
+                  Intermediate
+                </button>
+                <button
+                  class="filter-option"
+                  data-filter="skill"
+                  data-value="advanced"
+                >
+                  Advanced
+                </button>
+                <button
+                  class="filter-option"
+                  data-filter="skill"
+                  data-value="elite"
+                >
+                  Elite
+                </button>
+              </div>
+            </div>
+
+            <!-- Stock Filter -->
+            <div class="filter-group">
+              <label class="filter-label" data-i18n="filters.stock"
+                >Stock Status</label
+              >
+              <div class="filter-options">
+                <button
+                  class="filter-option active"
+                  data-filter="stock"
+                  data-value="all"
+                >
+                  All
+                </button>
+                <button
+                  class="filter-option"
+                  data-filter="stock"
+                  data-value="in-stock"
+                >
+                  In Stock
+                </button>
+                <button
+                  class="filter-option"
+                  data-filter="stock"
+                  data-value="low-stock"
+                >
+                  Low Stock
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="products-grid">
+          <!-- Products will be dynamically loaded here via JavaScript -->
+        </div>
+
+        <div class="products-footer">
+          <p class="products-count" id="products-count">12 products found</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: MINI CART -->
+    <div class="mini-cart-overlay" id="cart-overlay"></div>
+    <aside class="mini-cart" id="mini-cart">
+      <div class="cart-header">
+        <h3 data-i18n="cart.title">YOUR CART</h3>
+        <button class="cart-close" id="cart-close">&times;</button>
+      </div>
+
+      <div class="cart-items" id="cart-items">
+        <!-- Cart items will be dynamically loaded here -->
+        <div class="cart-empty" id="cart-empty">
+          <p data-i18n="cart.empty">Your cart is empty</p>
+        </div>
+      </div>
+
+      <div class="cart-summary">
+        <div class="summary-row">
+          <span data-i18n="cart.subtotal">Subtotal</span>
+          <span class="cart-subtotal" id="cart-subtotal">0.00 DT</span>
+        </div>
+
+        <!-- Coupon Section -->
+        <div class="coupon-section">
+          <input
+            type="text"
+            class="coupon-input"
+            id="coupon-input"
+            placeholder="Enter coupon code"
+            data-i18n-placeholder="cart.coupon.placeholder"
+          />
+          <button
+            class="coupon-btn"
+            id="apply-coupon"
+            data-i18n="cart.coupon.apply"
+          >
+            Apply
+          </button>
+        </div>
+        <div class="coupon-message" id="coupon-message"></div>
+
+        <!-- Shipping Calculation -->
+        <div class="shipping-section">
+          <label for="shipping-country" data-i18n="cart.shipping.country"
+            >Shipping to:</label
+          >
+          <select class="shipping-select" id="shipping-country">
+            <option value="tunisia">Tunisia (Free)</option>
+            <option value="algeria">Algeria (15 DT)</option>
+            <option value="morocco">Morocco (20 DT)</option>
+            <option value="europe">Europe (30 DT)</option>
+            <option value="international">International (50 DT)</option>
+          </select>
+          <div class="shipping-cost" id="shipping-cost">0.00 DT</div>
+        </div>
+
+        <!-- Tax Calculation -->
+        <div class="tax-section">
+          <span data-i18n="cart.tax">Tax (19%)</span>
+          <span class="tax-amount" id="tax-amount">0.00 DT</span>
+        </div>
+
+        <div class="summary-total">
+          <span data-i18n="cart.total">TOTAL</span>
+          <span class="cart-total" id="cart-total">0.00 DT</span>
+        </div>
+
+        <button
+          class="btn btn-checkout"
+          id="start-checkout"
+          data-i18n="cart.checkout"
+        >
+          PROCEED TO CHECKOUT
+        </button>
+      </div>
+    </aside>
+
+    <!-- SECTION 6: CHECKOUT SYSTEM -->
+    <section class="checkout-section" id="checkout">
+      <div class="container">
+        <div class="checkout-container" id="checkout-container">
+          <div class="checkout-header">
+            <h2 class="section-title" data-i18n="checkout.title">CHECKOUT</h2>
+            <div class="checkout-steps">
+              <div class="step active" data-step="1">
+                <span class="step-number">1</span>
+                <span class="step-label" data-i18n="checkout.step1"
+                  >Information</span
+                >
+              </div>
+              <div class="step" data-step="2">
+                <span class="step-number">2</span>
+                <span class="step-label" data-i18n="checkout.step2"
+                  >Payment</span
+                >
+              </div>
+              <div class="step" data-step="3">
+                <span class="step-number">3</span>
+                <span class="step-label" data-i18n="checkout.step3"
+                  >Confirmation</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="checkout-content">
+            <!-- Left Column: Form -->
+            <div class="checkout-form-container">
+              <form class="checkout-form" id="checkout-form">
+                <!-- Step 1: Information -->
+                <div class="checkout-step active" id="step-1">
+                  <h3 data-i18n="checkout.contact">Contact Information</h3>
+
+                  <div class="form-group">
+                    <label for="full-name" data-i18n="checkout.fullName"
+                      >Full Name</label
+                    >
+                    <input
+                      type="text"
+                      id="full-name"
+                      name="full-name"
+                      required
+                    />
+                    <div class="error-message" id="name-error"></div>
+                  </div>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="email" data-i18n="checkout.email"
+                        >Email Address</label
+                      >
+                      <input type="email" id="email" name="email" required />
+                      <div class="error-message" id="email-error"></div>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="phone" data-i18n="checkout.phone"
+                        >Phone Number</label
+                      >
+                      <input type="tel" id="phone" name="phone" required />
+                      <div class="error-message" id="phone-error"></div>
+                    </div>
+                  </div>
+
+                  <h3 data-i18n="checkout.shipping">Shipping Address</h3>
+
+                  <div class="form-group">
+                    <label for="address" data-i18n="checkout.address"
+                      >Street Address</label
+                    >
+                    <input type="text" id="address" name="address" required />
+                    <div class="error-message" id="address-error"></div>
+                  </div>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="city" data-i18n="checkout.city">City</label>
+                      <input type="text" id="city" name="city" required />
+                      <div class="error-message" id="city-error"></div>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="country" data-i18n="checkout.country"
+                        >Country</label
+                      >
+                      <select id="country" name="country">
+                        <option value="tunisia">Tunisia</option>
+                        <option value="algeria">Algeria</option>
+                        <option value="morocco">Morocco</option>
+                        <option value="libya">Libya</option>
+                        <option value="egypt">Egypt</option>
+                        <option value="other">Other</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="checkout-nav">
+                    <button
+                      type="button"
+                      class="btn btn-next"
+                      id="next-step-1"
+                      data-i18n="checkout.next"
+                    >
+                      Next: Payment
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Step 2: Payment -->
+                <div class="checkout-step" id="step-2">
+                  <h3 data-i18n="checkout.payment">Payment Method</h3>
+
+                  <div class="payment-methods">
+                    <div class="payment-method">
+                      <input
+                        type="radio"
+                        id="cod"
+                        name="payment"
+                        value="cod"
+                        checked
+                      />
+                      <label for="cod">
+                        <span class="payment-label" data-i18n="checkout.cod"
+                          >Cash on Delivery</span
+                        >
+                        <span class="payment-desc" data-i18n="checkout.codDesc"
+                          >Pay when you receive your order</span
+                        >
+                      </label>
+                    </div>
+
+                    <div class="payment-method">
+                      <input
+                        type="radio"
+                        id="card"
+                        name="payment"
+                        value="card"
+                      />
+                      <label for="card">
+                        <span class="payment-label" data-i18n="checkout.card"
+                          >Credit/Debit Card</span
+                        >
+                        <span class="payment-desc" data-i18n="checkout.cardDesc"
+                          >Secure online payment</span
+                        >
+                      </label>
+                    </div>
+                  </div>
+
+                  <!-- Card Details (Hidden by default) -->
+                  <div class="card-details" id="card-details">
+                    <div class="form-group">
+                      <label for="card-number" data-i18n="checkout.cardNumber"
+                        >Card Number</label
+                      >
+                      <input
+                        type="text"
+                        id="card-number"
+                        name="card-number"
+                        placeholder="1234 5678 9012 3456"
+                      />
+                    </div>
+
+                    <div class="form-row">
+                      <div class="form-group">
+                        <label for="card-expiry" data-i18n="checkout.expiry"
+                          >Expiry Date</label
+                        >
+                        <input
+                          type="text"
+                          id="card-expiry"
+                          name="card-expiry"
+                          placeholder="MM/YY"
+                        />
+                      </div>
+
+                      <div class="form-group">
+                        <label for="card-cvc" data-i18n="checkout.cvc"
+                          >CVC</label
+                        >
+                        <input
+                          type="text"
+                          id="card-cvc"
+                          name="card-cvc"
+                          placeholder="123"
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="checkout-nav">
+                    <button
+                      type="button"
+                      class="btn btn-prev"
+                      id="prev-step-2"
+                      data-i18n="checkout.prev"
+                    >
+                      Back
+                    </button>
+                    <button
+                      type="button"
+                      class="btn btn-next"
+                      id="next-step-2"
+                      data-i18n="checkout.placeOrder"
+                    >
+                      Place Order
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Step 3: Confirmation -->
+                <div class="checkout-step" id="step-3">
+                  <div class="confirmation">
+                    <div class="confirmation-icon">✓</div>
+                    <h3 data-i18n="checkout.success">Order Confirmed!</h3>
+                    <p data-i18n="checkout.successMessage">
+                      Thank you for your order. You will receive a confirmation
+                      email shortly.
+                    </p>
+                    <p class="order-id" data-i18n="checkout.orderId">
+                      Order ID: <span id="order-id">GC-2023-001</span>
+                    </p>
+
+                    <div class="confirmation-actions">
+                      <button
+                        type="button"
+                        class="btn btn-primary"
+                        id="continue-shopping"
+                        data-i18n="checkout.continue"
+                      >
+                        Continue Shopping
+                      </button>
+                      <button
+                        type="button"
+                        class="btn btn-secondary"
+                        id="view-order"
+                        data-i18n="checkout.track"
+                      >
+                        Track Order
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+
+            <!-- Right Column: Order Summary -->
+            <div class="checkout-summary">
+              <h3 data-i18n="checkout.summary">Order Summary</h3>
+              <div class="summary-items" id="checkout-items">
+                <!-- Order items will be dynamically loaded here -->
+              </div>
+
+              <div class="summary-totals">
+                <div class="summary-row">
+                  <span data-i18n="checkout.subtotal">Subtotal</span>
+                  <span id="checkout-subtotal">0.00 DT</span>
+                </div>
+                <div class="summary-row">
+                  <span data-i18n="checkout.shipping">Shipping</span>
+                  <span id="checkout-shipping">0.00 DT</span>
+                </div>
+                <div class="summary-row">
+                  <span data-i18n="checkout.tax">Tax</span>
+                  <span id="checkout-tax">0.00 DT</span>
+                </div>
+                <div class="summary-row discount">
+                  <span data-i18n="checkout.discount">Discount</span>
+                  <span id="checkout-discount">-0.00 DT</span>
+                </div>
+                <div class="summary-row total">
+                  <span data-i18n="checkout.total">TOTAL</span>
+                  <span id="checkout-total">0.00 DT</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: ATHLETE AUTHORITY -->
+    <section class="athletes-section" id="athletes">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="athletes.title">
+            ATHLETE AUTHORITY
+          </h2>
+          <p class="section-subtitle" data-i18n="athletes.subtitle">
+            Trusted by elite athletes worldwide
+          </p>
+        </div>
+
+        <div class="athletes-grid">
+          <div class="athlete-card">
+            <div class="athlete-image">
+              <img
+                src="https://images.unsplash.com/photo-1549060279-7e168fce7090?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Professional Calisthenics Athlete"
+              />
+            </div>
+            <div class="athlete-info">
+              <h3>KARIM BEN ALI</h3>
+              <p class="athlete-title" data-i18n="athletes.titles.champion">
+                National Street Workout Champion
+              </p>
+              <blockquote class="athlete-quote" data-i18n="athletes.quotes.1">
+                "GRAVCAL equipment provides the stability and precision needed
+                for competition-level training. This is not beginner gear - this
+                is professional hardware."
+              </blockquote>
+              <div class="athlete-stats">
+                <div class="stat">
+                  <span class="stat-value">8</span>
+                  <span class="stat-label" data-i18n="athletes.stats.years"
+                    >Years Pro</span
+                  >
+                </div>
+                <div class="stat">
+                  <span class="stat-value">3</span>
+                  <span class="stat-label" data-i18n="athletes.stats.titles"
+                    >National Titles</span
+                  >
+                </div>
+                <div class="stat">
+                  <span class="stat-value">100%</span>
+                  <span class="stat-label" data-i18n="athletes.stats.gravcal"
+                    >GRAVCAL User</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="athlete-card reverse">
+            <div class="athlete-image">
+              <img
+                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Professional Calisthenics Athlete"
+              />
+            </div>
+            <div class="athlete-info">
+              <h3>LEILA MEKKI</h3>
+              <p class="athlete-title" data-i18n="athletes.titles.coach">
+                Strength & Conditioning Coach
+              </p>
+              <blockquote class="athlete-quote" data-i18n="athletes.quotes.2">
+                "The engineering behind GRAVCAL parallettes and rings is
+                unmatched. My athletes achieve better form and faster
+                progression with this equipment."
+              </blockquote>
+              <div class="athlete-stats">
+                <div class="stat">
+                  <span class="stat-value">50+</span>
+                  <span class="stat-label" data-i18n="athletes.stats.athletes"
+                    >Athletes Trained</span
+                  >
+                </div>
+                <div class="stat">
+                  <span class="stat-value">5</span>
+                  <span class="stat-label" data-i18n="athletes.stats.gyms"
+                    >Gym Partnerships</span
+                  >
+                </div>
+                <div class="stat">
+                  <span class="stat-value">2018</span>
+                  <span class="stat-label" data-i18n="athletes.stats.since"
+                    >Since</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: EDUCATIONAL CONTENT -->
+    <section class="education-section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="education.title">
+            PERFORMANCE EDUCATION
+          </h2>
+          <p class="section-subtitle" data-i18n="education.subtitle">
+            Knowledge is power in calisthenics
+          </p>
+        </div>
+
+        <div class="education-grid">
+          <div class="education-card">
+            <div class="education-icon">⚙️</div>
+            <h3 data-i18n="education.topics.equipment">Equipment Importance</h3>
+            <p data-i18n="education.content.equipment">
+              Professional equipment isn't a luxury - it's a safety requirement.
+              Proper bars, rings, and parallettes ensure correct form, reduce
+              injury risk, and maximize training efficiency.
+            </p>
+          </div>
+
+          <div class="education-card">
+            <div class="education-icon">🛡️</div>
+            <h3 data-i18n="education.topics.injury">Injury Prevention</h3>
+            <p data-i18n="education.content.injury">
+              70% of calisthenics injuries stem from improper equipment or
+              technique. GRAVCAL equipment is engineered with biomechanics in
+              mind to protect joints and tendons.
+            </p>
+          </div>
+
+          <div class="education-card">
+            <div class="education-icon">🧠</div>
+            <h3 data-i18n="education.topics.mindset">Performance Mindset</h3>
+            <p data-i18n="education.content.mindset">
+              Elite performance requires elite tools. When your equipment
+              doesn't fail, your mind doesn't doubt. Train with confidence using
+              competition-grade gear.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: TESTIMONIALS -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="testimonials.title">
+            ATHLETE TESTIMONIALS
+          </h2>
+          <p class="section-subtitle" data-i18n="testimonials.subtitle">
+            Real feedback from the GRAVCAL community
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text" data-i18n="testimonials.1.text">
+              "As a gym owner, durability is everything. After 2 years of daily
+              use, our GRAVCAL pull-up bars show zero wear. This is
+              industrial-grade equipment."
+            </p>
+            <div class="testimonial-author">
+              <strong>YASSINE CHAABANE</strong>
+              <span data-i18n="testimonials.1.role">Gym Owner, Tunis</span>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text" data-i18n="testimonials.2.text">
+              "The rings' grip texture makes all the difference in muscle-up
+              transitions. Finally, equipment that understands what athletes
+              actually need."
+            </p>
+            <div class="testimonial-author">
+              <strong>SOUFIEN HAMDI</strong>
+              <span data-i18n="testimonials.2.role">Competition Athlete</span>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text" data-i18n="testimonials.3.text">
+              "Shipping to Algeria was seamless. The equipment arrived perfectly
+              packed. The quality exceeded my expectations - truly professional
+              grade."
+            </p>
+            <div class="testimonial-author">
+              <strong>NADIA BELHADJ</strong>
+              <span data-i18n="testimonials.3.role"
+                >Personal Trainer, Algiers</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10: COMMUNITY & NEWSLETTER -->
+    <section class="community-section" id="community">
+      <div class="container">
+        <div class="community-content">
+          <div class="community-info">
+            <h2 data-i18n="community.title">JOIN THE GRAVCAL COMMUNITY</h2>
+            <p data-i18n="community.description">
+              Get training programs, athlete interviews, and exclusive equipment
+              launches delivered to your inbox.
+            </p>
+
+            <div class="community-stats">
+              <div class="community-stat">
+                <span class="stat-number">2,500+</span>
+                <span class="stat-label" data-i18n="community.stats.athletes"
+                  >Elite Athletes</span
+                >
+              </div>
+              <div class="community-stat">
+                <span class="stat-number">150+</span>
+                <span class="stat-label" data-i18n="community.stats.gyms"
+                  >Partner Gyms</span
+                >
+              </div>
+              <div class="community-stat">
+                <span class="stat-number">12</span>
+                <span class="stat-label" data-i18n="community.stats.countries"
+                  >Countries</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="newsletter-form">
+            <h3 data-i18n="newsletter.title">ATHLETE NEWSLETTER</h3>
+            <form id="newsletter-form">
+              <div class="form-group">
+                <input
+                  type="email"
+                  id="newsletter-email"
+                  placeholder="Your email address"
+                  required
+                  data-i18n-placeholder="newsholder.email"
+                />
+                <div class="error-message" id="newsletter-error"></div>
+              </div>
+
+              <div class="form-group">
+                <select id="newsletter-level">
+                  <option value="" data-i18n="newsletter.select">
+                    Select your level
+                  </option>
+                  <option value="beginner" data-i18n="levels.beginner">
+                    Beginner
+                  </option>
+                  <option value="intermediate" data-i18n="levels.intermediate">
+                    Intermediate
+                  </option>
+                  <option value="advanced" data-i18n="levels.advanced">
+                    Advanced
+                  </option>
+                  <option value="elite" data-i18n="levels.elite">
+                    Elite/Competitor
+                  </option>
+                </select>
+              </div>
+
+              <button
+                type="submit"
+                class="btn btn-primary"
+                data-i18n="newsletter.submit"
+              >
+                JOIN COMMUNITY
+              </button>
+
+              <p class="privacy-note" data-i18n="newsletter.privacy">
+                By subscribing, you agree to our Privacy Policy. No spam, only
+                value.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 11: ENTERPRISE FOOTER -->
+    <footer class="enterprise-footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <div class="footer-logo">GRAVCAL</div>
+            <p class="footer-tagline" data-i18n="footer.tagline">
+              Gravity + Calisthenics
+            </p>
+            <p class="footer-manifesto" data-i18n="footer.manifesto">
+              We engineer equipment for athletes who refuse to compromise.
+              Professional grade. Competition proven. Gravity controlled.
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4 data-i18n="footer.equipment">EQUIPMENT</h4>
+              <ul>
+                <li>
+                  <a href="#products" data-i18n="footer.pullup"
+                    >Pull-Up Systems</a
+                  >
+                </li>
+                <li>
+                  <a href="#products" data-i18n="footer.parallettes"
+                    >Parallettes</a
+                  >
+                </li>
+                <li><a href="#products" data-i18n="footer.rings">Rings</a></li>
+                <li>
+                  <a href="#products" data-i18n="footer.bands"
+                    >Resistance Bands</a
+                  >
+                </li>
+                <li>
+                  <a href="#products" data-i18n="footer.weighted"
+                    >Weighted Equipment</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4 data-i18n="footer.company">COMPANY</h4>
+              <ul>
+                <li>
+                  <a href="#athletes" data-i18n="footer.athletes">Athletes</a>
+                </li>
+                <li>
+                  <a href="#education" data-i18n="footer.education"
+                    >Education</a
+                  >
+                </li>
+                <li>
+                  <a href="#testimonials" data-i18n="footer.testimonials"
+                    >Testimonials</a
+                  >
+                </li>
+                <li>
+                  <a href="#community" data-i18n="footer.community"
+                    >Community</a
+                  >
+                </li>
+                <li><a href="#" data-i18n="footer.contact">Contact</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4 data-i18n="footer.support">SUPPORT</h4>
+              <ul>
+                <li>
+                  <a href="#" data-i18n="footer.shipping">Shipping Policy</a>
+                </li>
+                <li>
+                  <a href="#" data-i18n="footer.returns">Returns & Warranty</a>
+                </li>
+                <li><a href="#" data-i18n="footer.size">Size Guide</a></li>
+                <li><a href="#" data-i18n="footer.faq">FAQ</a></li>
+                <li><a href="#" data-i18n="footer.wholesale">Wholesale</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4 data-i18n="footer.legal">LEGAL</h4>
+              <ul>
+                <li>
+                  <a href="#" data-i18n="footer.terms">Terms of Service</a>
+                </li>
+                <li>
+                  <a href="#" data-i18n="footer.privacy">Privacy Policy</a>
+                </li>
+                <li>
+                  <a href="#" data-i18n="footer.cookies">Cookie Policy</a>
+                </li>
+                <li>
+                  <a href="#" data-i18n="footer.compliance">Compliance</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-social">
+            <span data-i18n="footer.follow">Follow GRAVCAL:</span>
+            <div class="social-icons">
+              <a href="#" aria-label="Instagram">IG</a>
+              <a href="#" aria-label="YouTube">YT</a>
+              <a href="#" aria-label="Facebook">FB</a>
+              <a href="#" aria-label="TikTok">TT</a>
+            </div>
+          </div>
+
+          <div class="footer-legal">
+            <p data-i18n="footer.copyright">
+              © 2023 GRAVCAL. All rights reserved. Gravity + Calisthenics is a
+              registered trademark.
+            </p>
+            <p class="footer-location" data-i18n="footer.location">
+              Manufactured in Tunisia. Distributed worldwide.
+            </p>
+          </div>
+
+          <div class="footer-payments">
+            <div class="payment-icons">
+              <span>COD</span>
+              <span>VISA</span>
+              <span>MC</span>
+              <span>PP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Product Detail Modal -->
+    <div class="product-modal-overlay" id="product-modal-overlay"></div>
+    <div class="product-modal" id="product-modal">
+      <!-- Product details will be dynamically loaded here -->
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
